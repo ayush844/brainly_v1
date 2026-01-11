@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@layer theme {
+  :root {
+    --purple-dark: #5047e4;
+    --purple-light: #e0e8ff;
+    --gray-dark: #fafbfc;
+    --gray-light: #ffffff;
+  }
+}
